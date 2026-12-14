@@ -42,3 +42,17 @@
 | [**pyspark-ml-pipeline-demo**](https://github.com/exefncs2/pyspark-ml-pipeline-demo) | 資料管線串接練習：PostgreSQL（ODS／DWH／DM）+ Redis + RabbitMQ + PySpark + FastAPI／Vue 3 圖表展示 | `PySpark` `RabbitMQ` `Redis` `PostgreSQL` `FastAPI` `Vue 3` |
 | [**async-mysql-migrator**](https://github.com/exefncs2/async-mysql-migrator) | 非同步 MySQL 跨庫搬移工具：分批讀寫、清洗 `0000-00-00` 零日期、自動轉 `utf8mb4` 並附單元測試 | `Python` `asyncio` `aiomysql` `MySQL` |
 | [**flutter-fastapi-board**](https://github.com/exefncs2/flutter-fastapi-board) | FastAPI＋Flutter 輕量原型：內建 WebSocket QR Code 掃碼配對登入、JWT 與記憶體留言板 | `Flutter` `Dart` `FastAPI` `WebSocket` `JWT` |
+
+---
+
+## 🍄 Systems, Rust & Edge Tools
+
+| Project | Highlights | Stack |
+| :--- | :--- | :--- |
+| [**sporedesk**](https://github.com/exefncs2/sporedesk) / [**sporedesk-app**](https://github.com/exefncs2/sporedesk-app) | 零開埠 P2P 加密遠端桌面（CPU 差異過濾 × NVENC 硬體編碼 × Android `MediaCodec` 硬體解碼） | `Rust` `iroh` `NVENC` `Flutter` `Kotlin` |
+| [**sporeflow**](https://github.com/exefncs2/sporeflow) | 純 Rust 零複製記憶體向量比對引擎（`mprotect` 唯讀記憶體池、`0x00` 歸零、`1.3 KB` `no_std` Wasm） | `Rust` `Wasm` `Podman` |
+| [**sporevault**](https://github.com/exefncs2/sporevault) | 零第三方套件純 Rust 語意記憶庫、MCP 伺服器與外掛知識包載入器 | `Rust` `MCP` `Podman` |
+| [**spore-swarm**](https://github.com/exefncs2/spore-swarm) | 100% 離線多節點分片檔案搜尋引擎＋原生 GTK4 桌面小視窗 | `Rust` `GTK4` `Podman` |
+| [**sporeguard**](https://github.com/exefncs2/sporeguard) | Linux 系統日誌增量巡檢與 Fail-Closed 對外埠檢查工具 | `Python` `systemd` |
+| [**mycoant**](https://github.com/exefncs2/mycoant) | `12.8 MB` 純記憶體 KVM 微型作業系統（純 Rust 靜態 PID 1、`0.5s` 開機、無硬碟殘留） | `Rust` `KVM` `Linux Kernel` |
+| [**agy-peek**](https://github.com/exefncs2/agy-peek) | KDE Wayland 純記憶體閱後即焚螢幕截圖與短片擷取 MCP 工具（`Alt+P`） | `Python` `GTK4` `KWin` `MCP` |
