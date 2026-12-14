@@ -56,3 +56,11 @@
 | [**sporeguard**](https://github.com/exefncs2/sporeguard) | Linux 系統日誌增量巡檢與 Fail-Closed 對外埠檢查工具 | `Python` `systemd` |
 | [**mycoant**](https://github.com/exefncs2/mycoant) | `12.8 MB` 純記憶體 KVM 微型作業系統（純 Rust 靜態 PID 1、`0.5s` 開機、無硬碟殘留） | `Rust` `KVM` `Linux Kernel` |
 | [**agy-peek**](https://github.com/exefncs2/agy-peek) | KDE Wayland 純記憶體閱後即焚螢幕截圖與短片擷取 MCP 工具（`Alt+P`） | `Python` `GTK4` `KWin` `MCP` |
+
+---
+
+## ⚠️ License, Scope & Disclaimer（版權與免責聲明）
+
+- **公開與閉源界線**：本頁僅列出已公開之技術練習與展示型專案；未開源之私人或專有專案（包含控制面、系統設定與本機未公開項目）均維持私人閉源，不對外公開或提供存取。
+- **版權聲明（All Rights Reserved）**：除非特定儲存庫內另有明確記載之開源授權條款（`LICENSE`），本帳號其餘公開儲存庫皆僅供個人作品展示與技術交流檢視，保留一切權利（All Rights Reserved）；未經作者書面同意，禁止用於商業用途、重製或未經許可之再散布。
+- **免責聲明（Disclaimer）**：本帳號所有公開程式碼、架構範例與技術筆記皆依「現況（AS IS）」提供，不附帶任何明示或默示之擔保（包括但不限於適售性、特定用途適用性或無侵權保證）。任何因檢視、測試或使用相關內容所導致之直接、間接、附帶或資料遺失等損害，作者概不承擔任何法律或賠償責任。
